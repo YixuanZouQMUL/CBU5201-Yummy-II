@@ -2,6 +2,8 @@
 
 An anonymised, student-contributed food-image dataset for the CBU5201 Machine Learning mini-project. The primary task is image-based classification into `vegan`, `vegetarian`, and `non_vegetarian`.
 
+This course dataset and mini-project build on the [MLEnd Datasets initiative](https://mlenddatasets.github.io/), particularly [MLEnd Yummy](https://mlend.readthedocs.io/en/latest/#mlend-yummy), developed by the Data Science and AI Teaching Group at Queen Mary University of London. The images in this repository were collected separately by CBU5201 students.
+
 ## Download and layout
 
 The [v1.0.0 image release](https://github.com/YixuanZouQMUL/CBU5201-Yummy-II/releases/tag/v1.0.0) contains five ZIP parts and `release_manifest.json`. The [v1.1.0 metadata release](https://github.com/YixuanZouQMUL/CBU5201-Yummy-II/releases/tag/v1.1.0) contains the current spreadsheet and fixed benchmark split. Run the [mini-project notebook](CBU5201_Mini_Project_Stage2_Report_Template_2627.ipynb) to download and verify both automatically. The image download is approximately 8.4 GB; the notebook caches it for later runs.
